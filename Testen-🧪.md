@@ -1,1 +1,3 @@
-....
+Na dat iedereen klaar was met zijn taak, heeft iedereen gecheckt of alles goed werkte. Gekeken of de linkjes goed werken,menu en dat de responsief goed werkte op alle schermen. We kwamen achter dat de button (menu) niet werkte bij bepaalde visitekaartjes pagina's en ook deed bepaalde linkjes het niet. Onze teamlid Maaike heeft dat nog voor ons opgelost. Verder hoorde ik de volgende de dag dat iemand was vergeten om de desktop versie te koppelen aan het menu. Dit is een leermoment voor ons allemaal, om beter te communiceren met elkaar en nog meer dubbel checken.
+
+![image](https://user-images.githubusercontent.com/112861261/192736325-48b4d645-ce89-498c-ac2b-45d7dfb75b4c.png)
