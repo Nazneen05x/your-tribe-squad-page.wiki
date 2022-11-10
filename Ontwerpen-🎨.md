@@ -66,3 +66,16 @@ Na het maken van de schetsen, heb ik een moodboard gemaakt. Ik heb op het intern
 
 ![image](https://user-images.githubusercontent.com/112861261/192740044-84b7abe3-b801-46b0-af00-10d3088b575a.png)
 
+# Responsive design:
+
+Ik vond het heel moeilijk om deze, breakdown schets te maken. Omdat ik snapte media queries nog niet zo goed, ik was niet de enige van mijn team die het niet snapte. Daarom heb ik de media querie er niet bij gedaan. Ik heb alleen de break aangegeven en paar elementen. Ik had samen met Marwa hulp gevraagd aan Suus (leader).
+
+**Mijn eigen breakdown schets:**
+![image](https://user-images.githubusercontent.com/112861261/201225841-e87eb5ab-6f43-44ce-bdaa-366840003c3f.png)
+
+**Gezamenlijke breakdown schets:**
+![image](https://user-images.githubusercontent.com/112861261/201226048-60822d2e-7038-45af-90a5-48210a142b4c.png)
+
+De juiste breakdown schets, hoe het eigenlijk moest. Gemaakt op donderdag 10-11-2022. Hier streef ik naar, misschien nog beter.
+
+![image](https://user-images.githubusercontent.com/112861261/201226216-26318e8f-9327-436f-a4df-91df428f160c.png)
